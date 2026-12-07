@@ -1,30 +1,27 @@
 import { Navbar } from "../../components/navbar";
-import { Footer } from "../../components/footer";
-import { SitePage } from "../../components/site/ui";
-import { HomeHero } from "../../components/home/home-hero";
-import {
-  HomeAbout,
-  HomeClients,
-  HomeServices,
-} from "../../components/home/home-sections";
-import { HomeSolutions } from "../../components/home/home-solutions";
+import { HeroSlider } from "../../components/home/hero-slider";
+import { FactsSection } from "../../components/home/facts-section";
+import { ServicesGrid } from "../../components/home/services-grid";
+import { ProductSolutions } from "../../components/home/product-solutions";
 import { Testimonials } from "../../components/home/testimonials";
+import { ClientLogos } from "../../components/home/client-logos";
+import { Footer } from "../../components/footer";
 
 export default function Home() {
   return (
-    <SitePage>
+    <div className="flex min-h-screen flex-col bg-slate-50 transition-colors duration-500 dark:bg-[#060b16]">
       <Navbar />
 
       <main className="flex-1">
-        <HomeHero />
-        <HomeAbout />
-        <HomeServices />
-        <HomeSolutions />
+        <HeroSlider />
+        <FactsSection />
+        <ServicesGrid />
+        <ProductSolutions />
         <Testimonials />
-        <HomeClients />
+        <ClientLogos />
       </main>
 
       <Footer />
-    </SitePage>
+    </div>
   );
 }
