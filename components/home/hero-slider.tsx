@@ -76,7 +76,7 @@ export function HeroSlider() {
   const slide = heroSlides[current];
 
   return (
-    <section className="brand-grad relative overflow-hidden pb-40 text-white sm:pb-48">
+    <section className="brand-grad relative overflow-hidden pb-36 text-white sm:pb-40 lg:pb-44">
       {/* Slide image, blended into the gradient */}
       <AnimatePresence mode="sync">
         <motion.div
@@ -92,11 +92,19 @@ export function HeroSlider() {
             alt=""
             fill
             priority={current === 0}
+            quality={90}
             sizes="100vw"
-            className="object-cover opacity-25 mix-blend-overlay"
+            className="object-cover object-center opacity-45 mix-blend-overlay lg:object-[80%_center] lg:opacity-100 xl:object-[70%_center] lg:mix-blend-normal"
           />
         </motion.div>
       </AnimatePresence>
+
+      {/* Desktop: the brand gradient sits behind the text on the left
+          and fades out to the right so the image stays visible there */}
+      <div
+        aria-hidden
+        className="brand-grad pointer-events-none absolute inset-0 hidden lg:block lg:[mask-image:linear-gradient(90deg,#000_0%,#000_48%,rgba(0,0,0,.8)_58%,rgba(0,0,0,.25)_72%,transparent_84%)] xl:[mask-image:linear-gradient(90deg,#000_0%,#000_36%,rgba(0,0,0,.75)_47%,rgba(0,0,0,.2)_62%,transparent_76%)]"
+      />
 
       {/* Soft glow blobs */}
       <div className="pointer-events-none absolute inset-0">
@@ -123,7 +131,7 @@ export function HeroSlider() {
         }}
       />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-6 pt-16 text-center sm:px-8 sm:pt-20 lg:px-10">
+      <div className="relative z-10 mx-auto max-w-7xl px-6 pt-12 text-center sm:px-8 sm:pt-16 lg:px-10 lg:pt-20 lg:text-left">
         {/* Badge */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
@@ -158,17 +166,17 @@ export function HeroSlider() {
               delay={0.05}
               highlightFrom={highlightStart(slide.title)}
               highlightClassName="brand-text-light"
-              className="mx-auto mt-7 max-w-5xl text-[42px] font-extrabold leading-[1.04] tracking-[-0.045em] sm:text-6xl lg:text-[80px]"
+              className="mx-auto mt-7 max-w-5xl text-[42px] font-extrabold leading-[1.04] tracking-[-0.045em] sm:text-6xl lg:mx-0 lg:max-w-[600px] lg:text-[64px] xl:max-w-[660px] xl:text-[72px]"
             />
 
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-indigo-50/90 sm:text-lg">
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-indigo-50/90 sm:text-lg lg:mx-0 lg:max-w-[540px]">
               {slide.description}
             </p>
           </motion.div>
         </AnimatePresence>
 
         {/* CTA Buttons */}
-        <div className="mt-9 flex flex-wrap justify-center gap-3">
+        <div className="mt-9 flex flex-wrap justify-center gap-3 lg:justify-start">
           <Link
             href="/services"
             className="group inline-flex items-center gap-2 rounded-2xl bg-white px-6 py-3.5 text-sm font-bold text-blue-600 shadow-[0_18px_40px_-18px_rgba(15,23,42,.6)] transition-all duration-300 hover:-translate-y-1"
@@ -194,7 +202,7 @@ export function HeroSlider() {
 
         {/* Slide tabs */}
         {heroSlides.length > 1 && (
-          <div className="mx-auto mt-14 flex max-w-4xl items-stretch justify-center gap-3">
+          <div className="mx-auto mt-10 flex max-w-4xl items-stretch justify-center gap-3 sm:mt-12 lg:mx-0 lg:max-w-[640px] lg:justify-start">
             <button
               type="button"
               onClick={previous}
