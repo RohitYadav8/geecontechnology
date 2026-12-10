@@ -32,6 +32,22 @@ type ProductSolution = {
   order: number;
 };
 
+function normalise(text: string) {
+  return text.toLowerCase().replace(/[^a-z]/g, "").replace(/s$/, "");
+}
+
+/** The tag, only when it says something the name does not already say */
+function distinctTag(solution: ProductSolution) {
+  if (!solution.projectTag) return null;
+
+  const tag = normalise(solution.projectTag);
+  const name = normalise(solution.name);
+
+  return tag.includes(name) || name.includes(tag)
+    ? null
+    : solution.projectTag;
+}
+
 export function ProductSolutions() {
   const [solutions, setSolutions] = useState<
     ProductSolution[]
@@ -317,11 +333,9 @@ export function ProductSolutions() {
                             {solution.name}
                           </span>
 
-                          {solution.projectTag && (
+                          {distinctTag(solution) && (
                             <span className="mt-1 block truncate text-[11px] text-slate-400">
-                              {
-                                solution.projectTag
-                              }
+                              {distinctTag(solution)}
                             </span>
                           )}
                         </span>
@@ -388,7 +402,7 @@ export function ProductSolutions() {
                   >
                     {activeSolution.bannerImage ? (
                       <div
-                        className="flex min-h-[300px] w-full items-center justify-center bg-white p-4 sm:min-h-[340px] sm:p-5 lg:min-h-[380px] lg:p-6"
+                        className="flex min-h-[220px] w-full items-center justify-center bg-white p-3 sm:min-h-[260px] sm:p-4 lg:min-h-[280px]"
                       >
                         <Image
                           src={
@@ -399,7 +413,8 @@ export function ProductSolutions() {
                           }
                           width={1200}
                           height={800}
-                          sizes="(max-width: 1280px) 100vw, 52vw"
+                          quality={90}
+                          sizes="(max-width: 1280px) 100vw, 40vw"
                           className="h-auto max-h-[340px] w-auto max-w-full object-contain object-center"
                         />
                       </div>
@@ -411,17 +426,6 @@ export function ProductSolutions() {
                       </div>
                     )}
 
-                    {/* Project tag */}
-
-                    {activeSolution.projectTag && (
-                      <div
-                        className="absolute left-4 top-4 z-20 rounded-full border border-slate-200 bg-white/95 px-3.5 py-1.5 text-[11px] font-semibold text-slate-700 shadow-md backdrop-blur-xl"
-                      >
-                        {
-                          activeSolution.projectTag
-                        }
-                      </div>
-                    )}
                   </div>
 
                   {/* =========================================
