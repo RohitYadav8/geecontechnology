@@ -2,7 +2,7 @@ export const heroSlides = [
   {
     id: 1,
     image: "/banner-2.png",
-    title: "Take a control of your data",
+    title: "Take a Control of your data",
     description:
       "We help you to define your Data Strategies and select appropriate technologies based on your requirements",
   },
