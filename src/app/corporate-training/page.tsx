@@ -5,8 +5,6 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 import { AnimateIn } from "../../../components/animate-in";
 import { FloatingBlob } from "../../../components/floating-blob";
 
@@ -56,12 +54,6 @@ const consultancy = [
 export default function CorporateTrainingPage() {
   return (
     <div className="flex min-h-screen flex-col overflow-hidden bg-slate-50 dark:bg-[#060b16]">
-      {/* =====================================================
-          NAVBAR
-      ===================================================== */}
-
-      <Navbar />
-
       {/* =====================================================
           MAIN
       ===================================================== */}
@@ -308,11 +300,6 @@ export default function CorporateTrainingPage() {
         </section>
       </main>
 
-      {/* =====================================================
-          FOOTER
-      ===================================================== */}
-
-      <Footer />
     </div>
   );
 }

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Laptop showing a custom application dashboard with code and database modules">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1440"/>
+      <stop offset="0.6" stop-color="#16195a"/>
+      <stop offset="1" stop-color="#2b1563"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.6" r="0.6">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0e7ff"/>
+      <stop offset="1" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#475569"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+
+  <!-- platform glow -->
+  <ellipse cx="400" cy="420" rx="300" ry="34" fill="#6366f1" opacity="0.35"/>
+  <ellipse cx="400" cy="420" rx="300" ry="34" fill="none" stroke="url(#accent)" stroke-width="2"/>
+
+  <!-- laptop -->
+  <g transform="translate(190 80)">
+    <rect width="420" height="270" rx="16" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+    <rect x="14" y="14" width="392" height="242" rx="8" fill="#0d1440"/>
+    <!-- sidebar -->
+    <rect x="14" y="14" width="70" height="242" fill="#141c55"/>
+    <g fill="#818cf8" opacity="0.8">
+      <rect x="30" y="36" width="38" height="8" rx="4"/>
+      <rect x="30" y="62" width="30" height="6" rx="3" opacity="0.6"/>
+      <rect x="30" y="80" width="34" height="6" rx="3" opacity="0.6"/>
+      <rect x="30" y="98" width="26" height="6" rx="3" opacity="0.6"/>
+      <rect x="30" y="116" width="32" height="6" rx="3" opacity="0.6"/>
+    </g>
+    <!-- kpi -->
+    <rect x="98" y="30" width="90" height="50" rx="8" fill="#1d2670"/>
+    <rect x="108" y="42" width="40" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="108" y="56" width="60" height="12" rx="4" fill="#60a5fa"/>
+    <rect x="198" y="30" width="90" height="50" rx="8" fill="#1d2670"/>
+    <rect x="208" y="42" width="40" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="208" y="56" width="50" height="12" rx="4" fill="#a78bfa"/>
+    <rect x="298" y="30" width="94" height="50" rx="8" fill="#1d2670"/>
+    <rect x="308" y="42" width="40" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="308" y="56" width="66" height="12" rx="4" fill="#22d3ee"/>
+    <!-- chart -->
+    <rect x="98" y="92" width="190" height="150" rx="8" fill="#1d2670"/>
+    <g>
+      <rect x="116" y="190" width="16" height="40" rx="3" fill="#3b82f6"/>
+      <rect x="142" y="160" width="16" height="70" rx="3" fill="#6366f1"/>
+      <rect x="168" y="176" width="16" height="54" rx="3" fill="#8b5cf6"/>
+      <rect x="194" y="136" width="16" height="94" rx="3" fill="#a855f7"/>
+      <rect x="220" y="150" width="16" height="80" rx="3" fill="#22d3ee"/>
+      <rect x="246" y="116" width="16" height="114" rx="3" fill="#06b6d4"/>
+    </g>
+    <!-- donut -->
+    <rect x="298" y="92" width="94" height="150" rx="8" fill="#1d2670"/>
+    <circle cx="345" cy="150" r="28" fill="none" stroke="#334155" stroke-width="12"/>
+    <circle cx="345" cy="150" r="28" fill="none" stroke="url(#accent)" stroke-width="12" stroke-dasharray="120 176" transform="rotate(-90 345 150)"/>
+    <rect x="314" y="200" width="62" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="314" y="214" width="44" height="6" rx="3" fill="#64748b"/>
+  </g>
+  <path d="M150 350h500l-30 28H180z" fill="url(#base)"/>
+  <rect x="360" y="352" width="80" height="6" rx="3" fill="#0f172a" opacity="0.5"/>
+
+  <!-- code chip -->
+  <g transform="translate(70 90)">
+    <rect width="110" height="80" rx="18" fill="#1b1f5e" fill-opacity="0.92" stroke="url(#accent)" stroke-width="1.5"/>
+    <path d="M38 28l-14 12 14 12M72 28l14 12 -14 12M60 22l-10 36" fill="none" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- database chip -->
+  <g transform="translate(630 120)">
+    <rect width="100" height="100" rx="18" fill="#1b1f5e" fill-opacity="0.92" stroke="url(#accent)" stroke-width="1.5"/>
+    <g fill="none" stroke="#67e8f9" stroke-width="4">
+      <ellipse cx="50" cy="32" rx="24" ry="9"/>
+      <path d="M26 32v36c0 5 11 9 24 9s24 -4 24 -9v-36"/>
+      <path d="M26 50c0 5 11 9 24 9s24 -4 24 -9"/>
+    </g>
+  </g>
+</svg>

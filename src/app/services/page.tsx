@@ -5,8 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 import { AnimateIn } from "../../../components/animate-in";
 
 type Service = {
@@ -62,8 +60,6 @@ export default function ServicesPage() {
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 dark:bg-[#060b16]">
-      <Navbar />
-
       <main className="flex-1">
         {/* ================================================= */}
         {/* HERO */}
@@ -214,7 +210,6 @@ export default function ServicesPage() {
         </section>
       </main>
 
-      <Footer />
     </div>
   );
 }

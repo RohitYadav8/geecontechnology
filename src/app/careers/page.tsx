@@ -19,8 +19,6 @@ import {
   BriefcaseBusiness,
 } from "lucide-react";
 
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 import { AnimateIn } from "../../../components/animate-in";
 import { AnimatedHeading } from "../../../components/animated-heading";
 import { FloatingBlob } from "../../../components/floating-blob";
@@ -382,8 +380,6 @@ export default function CareersPage() {
 
   return (
     <div className="relative min-h-screen bg-slate-50 dark:bg-[#060b16]">
-      <Navbar />
-
       <main className="relative flex-1 overflow-hidden">
         {/* =========================================================
             HERO
@@ -955,7 +951,6 @@ export default function CareersPage() {
         </section>
       </main>
 
-      <Footer />
 
       {/* =========================================================
           SUCCESS TOAST

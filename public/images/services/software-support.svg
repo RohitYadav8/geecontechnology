@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Code editor with monitoring and maintenance indicators">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1033"/>
+      <stop offset="0.55" stop-color="#151a4d"/>
+      <stop offset="1" stop-color="#2a1259"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2363"/>
+      <stop offset="1" stop-color="#11173f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+
+  <!-- editor window -->
+  <g transform="translate(150 70) rotate(-4)">
+    <rect width="470" height="320" rx="18" fill="url(#panel)" stroke="#4f63ff" stroke-opacity="0.5"/>
+    <rect width="470" height="40" rx="18" fill="#0d1238"/>
+    <circle cx="26" cy="20" r="6" fill="#f472b6"/>
+    <circle cx="46" cy="20" r="6" fill="#fbbf24"/>
+    <circle cx="66" cy="20" r="6" fill="#34d399"/>
+    <rect x="44" y="62" width="2" height="236" fill="#ffffff" opacity="0.08"/>
+    <g font-family="monospace" font-size="11" fill="#64748b">
+      <text x="16" y="78">01</text><text x="16" y="102">02</text><text x="16" y="126">03</text>
+      <text x="16" y="150">04</text><text x="16" y="174">05</text><text x="16" y="198">06</text>
+      <text x="16" y="222">07</text><text x="16" y="246">08</text><text x="16" y="270">09</text>
+    </g>
+    <g>
+      <rect x="62" y="70" width="70" height="9" rx="4" fill="#a78bfa"/>
+      <rect x="140" y="70" width="120" height="9" rx="4" fill="#60a5fa"/>
+      <rect x="82" y="94" width="90" height="9" rx="4" fill="#22d3ee"/>
+      <rect x="180" y="94" width="150" height="9" rx="4" fill="#94a3b8" opacity="0.6"/>
+      <rect x="82" y="118" width="60" height="9" rx="4" fill="#f472b6"/>
+      <rect x="150" y="118" width="100" height="9" rx="4" fill="#60a5fa"/>
+      <rect x="102" y="142" width="180" height="9" rx="4" fill="#94a3b8" opacity="0.6"/>
+      <rect x="102" y="166" width="80" height="9" rx="4" fill="#34d399"/>
+      <rect x="190" y="166" width="110" height="9" rx="4" fill="#a78bfa"/>
+      <rect x="82" y="190" width="140" height="9" rx="4" fill="#60a5fa"/>
+      <rect x="62" y="214" width="50" height="9" rx="4" fill="#a78bfa"/>
+      <rect x="82" y="238" width="160" height="9" rx="4" fill="#94a3b8" opacity="0.6"/>
+      <rect x="62" y="262" width="40" height="9" rx="4" fill="#22d3ee"/>
+    </g>
+    <rect x="56" y="184" width="400" height="22" rx="4" fill="#6366f1" opacity="0.18"/>
+  </g>
+
+  <!-- status panel -->
+  <g transform="translate(520 210)">
+    <rect width="210" height="190" rx="18" fill="#141a4a" fill-opacity="0.92" stroke="url(#accent)" stroke-width="1.5"/>
+    <text x="20" y="34" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">System Health</text>
+    <g font-family="Arial, sans-serif" font-size="11" fill="#cbd5e1">
+      <circle cx="28" cy="64" r="9" fill="#10b981" opacity="0.2"/><path d="M23 64l4 4 7-8" stroke="#34d399" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <rect x="46" y="59" width="80" height="8" rx="4" fill="#475569"/><rect x="150" y="59" width="40" height="8" rx="4" fill="#34d399" opacity="0.7"/>
+      <circle cx="28" cy="96" r="9" fill="#10b981" opacity="0.2"/><path d="M23 96l4 4 7-8" stroke="#34d399" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <rect x="46" y="91" width="100" height="8" rx="4" fill="#475569"/><rect x="160" y="91" width="30" height="8" rx="4" fill="#34d399" opacity="0.7"/>
+      <circle cx="28" cy="128" r="9" fill="#f59e0b" opacity="0.2"/><circle cx="28" cy="128" r="3" fill="#fbbf24"/>
+      <rect x="46" y="123" width="70" height="8" rx="4" fill="#475569"/><rect x="140" y="123" width="50" height="8" rx="4" fill="#fbbf24" opacity="0.7"/>
+    </g>
+    <polyline points="20,170 50,158 80,164 110,148 140,152 170,136 190,140" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- gear badge -->
+  <g transform="translate(110 330)">
+    <circle r="54" fill="#1e1b4b" stroke="url(#accent)" stroke-width="2"/>
+    <g fill="none" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round">
+      <circle r="16"/>
+      <path d="M0 -32v10M0 22v10M-32 0h10M22 0h10M-22.6 -22.6l7 7M15.6 15.6l7 7M-22.6 22.6l7 -7M15.6 -15.6l7 -7"/>
+    </g>
+  </g>
+</svg>

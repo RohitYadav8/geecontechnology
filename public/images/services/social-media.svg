@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Smartphone with social engagement icons and audience growth">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140b3d"/>
+      <stop offset="0.55" stop-color="#22105a"/>
+      <stop offset="1" stop-color="#0b1f55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e2470"/>
+      <stop offset="1" stop-color="#131648"/>
+    </linearGradient>
+    <linearGradient id="a1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+    <linearGradient id="a2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ec4899"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+    <linearGradient id="a3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <linearGradient id="a4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+
+  <!-- phone -->
+  <g transform="translate(300 40) rotate(12 100 210)">
+    <rect width="200" height="410" rx="32" fill="#0a0d2c" stroke="#8b5cf6" stroke-opacity="0.7" stroke-width="2"/>
+    <rect x="12" y="14" width="176" height="382" rx="24" fill="url(#screen)"/>
+    <rect x="76" y="24" width="48" height="8" rx="4" fill="#0a0d2c"/>
+    <!-- post card -->
+    <rect x="26" y="48" width="148" height="110" rx="14" fill="#ffffff" fill-opacity="0.07"/>
+    <circle cx="44" cy="66" r="9" fill="url(#a2)"/>
+    <rect x="60" y="62" width="60" height="7" rx="3.5" fill="#cbd5e1"/>
+    <rect x="34" y="84" width="132" height="54" rx="8" fill="url(#a4)" opacity="0.65"/>
+    <path d="M40 132l26 -24 20 16 22 -20 50 28z" fill="#ffffff" opacity="0.35"/>
+    <!-- app tiles -->
+    <rect x="26" y="176" width="64" height="64" rx="16" fill="url(#a1)"/>
+    <rect x="110" y="176" width="64" height="64" rx="16" fill="url(#a2)"/>
+    <rect x="26" y="258" width="64" height="64" rx="16" fill="url(#a3)"/>
+    <rect x="110" y="258" width="64" height="64" rx="16" fill="url(#a4)"/>
+    <!-- heart -->
+    <path d="M58 220c-12 -9 -18 -15 -18 -22a8 8 0 0 1 18 -4a8 8 0 0 1 18 4c0 7 -6 13 -18 22z" fill="#fff"/>
+    <!-- chat -->
+    <path d="M126 194h32a6 6 0 0 1 6 6v16a6 6 0 0 1 -6 6h-20l-10 8v-8h-2a6 6 0 0 1 -6 -6v-16a6 6 0 0 1 6 -6z" fill="#fff"/>
+    <!-- share -->
+    <g fill="#fff"><circle cx="46" cy="290" r="6"/><circle cx="70" cy="276" r="6"/><circle cx="70" cy="304" r="6"/></g>
+    <path d="M46 290L70 276M46 290L70 304" stroke="#fff" stroke-width="3"/>
+    <!-- megaphone -->
+    <path d="M128 282h10l20 -12v40l-20 -12h-10z" fill="#fff"/>
+    <rect x="132" y="298" width="7" height="12" rx="2" fill="#fff"/>
+    <rect x="26" y="338" width="148" height="40" rx="12" fill="#ffffff" fill-opacity="0.07"/>
+    <rect x="40" y="354" width="90" height="8" rx="4" fill="#94a3b8"/>
+  </g>
+
+  <!-- floating badges -->
+  <g transform="translate(120 120)">
+    <rect width="150" height="70" rx="18" fill="#1b1f5e" fill-opacity="0.92" stroke="url(#a2)" stroke-width="1.5"/>
+    <circle cx="35" cy="35" r="18" fill="url(#a2)"/>
+    <path d="M35 44c-8 -6 -12 -10 -12 -15a5.5 5.5 0 0 1 12 -3a5.5 5.5 0 0 1 12 3c0 5 -4 9 -12 15z" fill="#fff"/>
+    <rect x="64" y="24" width="64" height="9" rx="4.5" fill="#f9a8d4"/>
+    <rect x="64" y="40" width="44" height="7" rx="3.5" fill="#64748b"/>
+  </g>
+  <g transform="translate(560 90)">
+    <rect width="160" height="70" rx="18" fill="#1b1f5e" fill-opacity="0.92" stroke="url(#a3)" stroke-width="1.5"/>
+    <circle cx="35" cy="35" r="18" fill="url(#a3)"/>
+    <g fill="#fff"><circle cx="31" cy="31" r="5"/><path d="M22 45a9 9 0 0 1 18 0z"/><circle cx="42" cy="29" r="4" opacity="0.7"/></g>
+    <rect x="64" y="24" width="72" height="9" rx="4.5" fill="#67e8f9"/>
+    <rect x="64" y="40" width="50" height="7" rx="3.5" fill="#64748b"/>
+  </g>
+  <g transform="translate(560 300)">
+    <rect width="170" height="110" rx="18" fill="#1b1f5e" fill-opacity="0.92" stroke="url(#a4)" stroke-width="1.5"/>
+    <rect x="20" y="70" width="18" height="24" rx="4" fill="#6366f1"/>
+    <rect x="48" y="56" width="18" height="38" rx="4" fill="#8b5cf6"/>
+    <rect x="76" y="44" width="18" height="50" rx="4" fill="#a855f7"/>
+    <rect x="104" y="30" width="18" height="64" rx="4" fill="#22d3ee"/>
+    <rect x="132" y="18" width="18" height="76" rx="4" fill="#06b6d4"/>
+  </g>
+</svg>

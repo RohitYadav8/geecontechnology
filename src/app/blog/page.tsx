@@ -7,8 +7,6 @@ import {
   User,
 } from "lucide-react";
 
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 import { AnimateIn } from "../../../components/animate-in";
 import { FloatingBlob } from "../../../components/floating-blob";
 
@@ -35,8 +33,6 @@ export default async function BlogPage() {
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 dark:bg-[#060b16]">
-      <Navbar />
-
       <main className="flex-1">
         {/* HERO */}
 
@@ -194,7 +190,6 @@ export default async function BlogPage() {
         </section>
       </main>
 
-      <Footer />
     </div>
   );
 }

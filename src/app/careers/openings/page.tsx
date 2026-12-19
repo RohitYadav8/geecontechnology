@@ -19,8 +19,6 @@ import {
   Search,
 } from "lucide-react";
 
-import { Navbar } from "../../../../components/navbar";
-import { Footer } from "../../../../components/footer";
 import { AnimateIn } from "../../../../components/animate-in";
 import { AnimatedHeading } from "../../../../components/animated-heading";
 import { FloatingBlob } from "../../../../components/floating-blob";
@@ -124,8 +122,6 @@ export default function CareerOpeningsPage() {
 
   return (
     <div className="relative min-h-screen bg-slate-50 dark:bg-[#060b16]">
-      <Navbar />
-
       <main className="relative min-h-[70vh] flex-1 overflow-hidden">
         {/* =========================================================
             HEADER
@@ -454,7 +450,6 @@ export default function CareerOpeningsPage() {
         </section>
       </main>
 
-      <Footer />
     </div>
   );
 }

@@ -2,8 +2,6 @@
 
 import { useState } from "react";
 import { Upload, Send, CheckCircle, FileText, X } from "lucide-react";
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 import { AnimateIn } from "../../../components/animate-in";
 import { AnimatedHeading } from "../../../components/animated-heading";
 import { FloatingBlob } from "../../../components/floating-blob";
@@ -407,8 +405,6 @@ export default function CandidateScreeningPage() {
 
     return (
         <div className="flex min-h-screen flex-col bg-slate-50 dark:bg-[#060b16]">
-            <Navbar />
-
             <main className="relative flex-1 overflow-hidden">
                 {/* Hero */}
 
@@ -810,7 +806,6 @@ export default function CandidateScreeningPage() {
                 </section>
             </main>
 
-            <Footer />
 
             {/* Success Toast */}
 

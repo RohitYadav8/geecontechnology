@@ -3,8 +3,6 @@
 
 import { useEffect, useState } from "react";
 
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 import { CtaSection } from "../../../components/cta-section";
 
 import {
@@ -58,9 +56,6 @@ export default function ClienteleEngagementPage() {
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 dark:bg-[#060b16]">
-      {/* Navbar */}
-      <Navbar />
-
       <main className="relative flex-1 overflow-hidden">
         <ClientHero />
 
@@ -179,8 +174,6 @@ export default function ClienteleEngagementPage() {
       {/* CTA */}
       <CtaSection />
 
-      {/* Footer */}
-      <Footer />
     </div>
   );
 }

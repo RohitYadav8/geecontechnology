@@ -2,8 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 import { AnimateIn } from "../../../components/animate-in";
 import { FloatingBlob } from "../../../components/floating-blob";
 import { prisma } from "../../../lib/prisma";
@@ -27,8 +25,6 @@ export default async function CaseStudiesPage() {
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 dark:bg-[#060b16]">
-      <Navbar />
-
       <main className="flex-1">
         {/* Header */}
         <section className="brand-grad relative overflow-hidden px-6 pb-40 pt-16 text-center text-white sm:px-8 sm:pb-44 sm:pt-20 lg:px-10">
@@ -153,7 +149,6 @@ export default async function CaseStudiesPage() {
         </section>
       </main>
 
-      <Footer />
     </div>
   );
 }

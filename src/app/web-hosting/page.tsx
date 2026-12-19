@@ -1,7 +1,5 @@
 import Image from "next/image";
 
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 
 import { AnimateIn } from "../../../components/animate-in";
 import { FloatingBlob } from "../../../components/floating-blob";
@@ -38,12 +36,6 @@ const HEADING_DOT =
 export default function WebHostingServicesPage() {
   return (
     <div className="relative flex min-h-screen flex-col overflow-hidden bg-slate-50 dark:bg-[#060b16]">
-      {/* =====================================================
-          NAVBAR
-      ===================================================== */}
-
-      <Navbar />
-
       {/* =====================================================
           MAIN
       ===================================================== */}
@@ -357,11 +349,6 @@ export default function WebHostingServicesPage() {
         </section>
       </main>
 
-      {/* =====================================================
-          FOOTER
-      ===================================================== */}
-
-      <Footer />
     </div>
   );
 }

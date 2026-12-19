@@ -3,8 +3,6 @@
 import Image from "next/image";
 import { Check, Eye, Flag, ArrowRight } from "lucide-react";
 
-import { Navbar } from "../../../../components/navbar";
-import { Footer } from "../../../../components/footer";
 import { AnimateIn } from "../../../../components/animate-in";
 import { AnimatedHeading } from "../../../../components/animated-heading";
 import {
@@ -36,8 +34,6 @@ export default function MissionVisionPage() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-slate-50 text-slate-900 dark:bg-[#060b16] dark:text-white">
       <ScrollProgress />
-
-      <Navbar />
 
       <main className="relative">
         {/* =========================================================
@@ -278,7 +274,6 @@ export default function MissionVisionPage() {
         <div className="h-16 sm:h-20" />
       </main>
 
-      <Footer />
     </div>
   );
 }

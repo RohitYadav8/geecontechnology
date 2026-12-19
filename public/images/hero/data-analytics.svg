@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Laptop displaying a data analytics dashboard on a glowing platform">
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <linearGradient id="b4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <radialGradient id="pad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- platform -->
+  <ellipse cx="330" cy="400" rx="290" ry="56" fill="url(#pad)"/>
+  <ellipse cx="330" cy="400" rx="250" ry="40" fill="none" stroke="url(#ring)" stroke-width="3"/>
+  <ellipse cx="330" cy="400" rx="200" ry="30" fill="none" stroke="url(#ring)" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- laptop screen (perspective) -->
+  <g>
+    <path d="M150 70 L560 40 L540 330 L170 340 Z" fill="url(#frame)"/>
+    <path d="M166 86 L544 58 L526 316 L184 324 Z" fill="url(#screen)"/>
+    <!-- header -->
+    <path d="M190 102 L320 94 L320 102 L190 110Z" fill="#4f46e5" opacity="0.8"/>
+    <path d="M420 88 L520 82 L520 88 L420 94Z" fill="#94a3b8"/>
+    <!-- bars -->
+    <g>
+      <path d="M200 300 L214 300 L214 200 L200 201Z" fill="url(#b1)"/>
+      <path d="M220 300 L234 300 L234 240 L220 240Z" fill="url(#b2)"/>
+      <path d="M240 300 L254 300 L254 170 L240 171Z" fill="url(#b4)"/>
+      <path d="M268 299 L282 299 L282 150 L268 151Z" fill="url(#b1)"/>
+      <path d="M288 299 L302 299 L302 220 L288 221Z" fill="url(#b3)"/>
+      <path d="M308 299 L322 299 L322 182 L308 183Z" fill="url(#b2)"/>
+      <path d="M336 298 L350 298 L350 130 L336 131Z" fill="url(#b4)"/>
+      <path d="M356 298 L370 298 L370 196 L356 197Z" fill="url(#b1)"/>
+      <path d="M376 297 L390 297 L390 150 L376 151Z" fill="url(#b2)"/>
+      <path d="M404 297 L418 297 L418 120 L404 121Z" fill="url(#b3)"/>
+      <path d="M424 296 L438 296 L438 176 L424 177Z" fill="url(#b4)"/>
+      <path d="M444 296 L458 296 L458 110 L444 111Z" fill="url(#b1)"/>
+      <path d="M472 295 L486 295 L486 160 L472 161Z" fill="url(#b2)"/>
+      <path d="M492 295 L506 295 L506 100 L492 101Z" fill="url(#b4)"/>
+    </g>
+    <polyline points="200,250 250,230 300,240 350,200 400,210 450,170 506,150" fill="none" stroke="#0ea5e9" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M196 302 L512 294" stroke="#94a3b8" stroke-width="1.5"/>
+  </g>
+
+  <!-- keyboard base -->
+  <path d="M170 340 L540 330 L610 380 L110 392 Z" fill="url(#base)"/>
+  <path d="M110 392 L610 380 L610 388 L112 400Z" fill="#475569"/>
+  <path d="M300 360 L420 357 L426 370 L296 373Z" fill="#94a3b8"/>
+</svg>

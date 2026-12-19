@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Protective shield with a lock guarding connected digital assets">
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.5" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <radialGradient id="pad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="320" cy="410" rx="280" ry="50" fill="url(#pad)"/>
+  <ellipse cx="320" cy="410" rx="240" ry="36" fill="none" stroke="url(#ring)" stroke-width="3"/>
+  <circle cx="320" cy="220" r="200" fill="url(#aura)"/>
+
+  <!-- orbit -->
+  <ellipse cx="320" cy="230" rx="250" ry="90" fill="none" stroke="url(#ring)" stroke-width="2" stroke-dasharray="4 10" opacity="0.8" transform="rotate(-12 320 230)"/>
+
+  <!-- asset nodes -->
+  <g>
+    <g transform="translate(92 250)">
+      <rect x="-34" y="-28" width="68" height="56" rx="14" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-opacity="0.5"/>
+      <g fill="none" stroke="#e0f2fe" stroke-width="3.5"><ellipse cx="0" cy="-10" rx="16" ry="6"/><path d="M-16 -10v20c0 3 7 6 16 6s16 -3 16 -6v-20"/></g>
+    </g>
+    <g transform="translate(548 190)">
+      <rect x="-34" y="-28" width="68" height="56" rx="14" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-opacity="0.5"/>
+      <rect x="-18" y="-14" width="36" height="24" rx="4" fill="none" stroke="#e0f2fe" stroke-width="3.5"/>
+      <path d="M-8 16h16" stroke="#e0f2fe" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(470 330)">
+      <rect x="-30" y="-26" width="60" height="52" rx="14" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-opacity="0.5"/>
+      <path d="M-12 -14h16l8 8v20h-24z" fill="none" stroke="#e0f2fe" stroke-width="3.5" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- shield -->
+  <path d="M320 60 L440 104 V210 C440 290 384 340 320 368 C256 340 200 290 200 210 V104 Z" fill="url(#shield)"/>
+  <path d="M320 84 L420 120 V210 C420 276 374 318 320 344 C266 318 220 276 220 210 V120 Z" fill="url(#inner)"/>
+  <path d="M240 128 L320 98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- lock -->
+  <path d="M290 200 v-26 a30 30 0 0 1 60 0 v26" fill="none" stroke="#c7d2fe" stroke-width="12" stroke-linecap="round"/>
+  <rect x="272" y="196" width="96" height="84" rx="16" fill="url(#shield)"/>
+  <circle cx="320" cy="230" r="11" fill="#1e1b4b"/>
+  <rect x="315" y="234" width="10" height="24" rx="5" fill="#1e1b4b"/>
+</svg>
