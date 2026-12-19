@@ -10,8 +10,6 @@ import {
   Tag,
 } from "lucide-react";
 
-import { Navbar } from "../../../../components/navbar";
-import { Footer } from "../../../../components/footer";
 import { AnimateIn } from "../../../../components/animate-in";
 import { FloatingBlob } from "../../../../components/floating-blob";
 
@@ -119,8 +117,6 @@ export default async function BlogDetailPage({
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 dark:bg-[#060b16]">
-      <Navbar />
-
       <main className="flex-1">
         {/* ==================================================
             ARTICLE HEADER
@@ -298,7 +294,6 @@ export default async function BlogDetailPage({
         </article>
       </main>
 
-      <Footer />
     </div>
   );
 }

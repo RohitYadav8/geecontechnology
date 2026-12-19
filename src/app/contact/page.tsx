@@ -14,8 +14,6 @@ import {
   Loader2,
 } from "lucide-react";
 
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 import { AnimateIn } from "../../../components/animate-in";
 import { AnimatedHeading } from "../../../components/animated-heading";
 import { FloatingBlob } from "../../../components/floating-blob";
@@ -204,8 +202,6 @@ export default function ContactUsPage() {
 
   return (
     <div className="flex min-h-screen flex-col overflow-hidden bg-slate-50 dark:bg-[#060b16]">
-      <Navbar />
-
       <main className="relative flex-1">
         {/* ================= HERO ================= */}
 
@@ -466,7 +462,6 @@ export default function ContactUsPage() {
         </section>
       </main>
 
-      <Footer />
 
       {/* ================= SUCCESS TOAST ================= */}
 

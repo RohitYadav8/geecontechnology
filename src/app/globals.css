@@ -75,3 +75,160 @@ body {
 .dark .brand-text {
   background-image: linear-gradient(90deg, #60a5fa, #a78bfa);
 }
+
+/* =========================================================
+   GEECON HOMEPAGE (components/geecon) — design tokens
+========================================================= */
+
+/* Smooth theme switch: enabled only for the moment of toggling */
+html.theme-switching,
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition-property: background-color, border-color, color, fill, stroke, box-shadow !important;
+  transition-duration: 450ms !important;
+  transition-timing-function: ease !important;
+}
+
+.gx-page {
+  background-color: #f4f6ff;
+  color: #0f172a;
+}
+
+.dark .gx-page {
+  background-color: #060a1f;
+  color: #e2e8f0;
+}
+
+/* Gradient text used for highlighted words */
+.gx-grad-text {
+  background-image: linear-gradient(90deg, #2563eb 0%, #7c3aed 55%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dark .gx-grad-text {
+  background-image: linear-gradient(90deg, #60a5fa 0%, #a78bfa 55%, #22d3ee 100%);
+}
+
+.gx-grad-text-hero {
+  background-image: linear-gradient(90deg, #67e8f9 0%, #a5b4fc 50%, #e879f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Animated hero / footer gradient */
+.gx-hero-bg {
+  background-color: #1e1b6b;
+  background-image:
+    radial-gradient(60% 80% at 85% 40%, rgba(139, 92, 246, 0.55) 0%, transparent 60%),
+    radial-gradient(50% 70% at 10% 90%, rgba(6, 182, 212, 0.35) 0%, transparent 60%),
+    linear-gradient(115deg, #1d2a8a 0%, #3b1f9e 45%, #5b21b6 70%, #1e40af 100%);
+  background-size: 140% 140%, 140% 140%, 220% 220%;
+  animation: gx-gradient-shift 18s ease-in-out infinite alternate;
+}
+
+.dark .gx-hero-bg {
+  background-color: #070b24;
+  background-image:
+    radial-gradient(60% 80% at 85% 40%, rgba(124, 58, 237, 0.45) 0%, transparent 60%),
+    radial-gradient(50% 70% at 10% 90%, rgba(6, 182, 212, 0.22) 0%, transparent 60%),
+    linear-gradient(115deg, #070b24 0%, #11124a 45%, #24105e 70%, #0a1640 100%);
+}
+
+.gx-footer-bg {
+  background-color: #3b1fd6;
+  background-image:
+    radial-gradient(45% 70% at 50% 100%, rgba(192, 38, 211, 0.45) 0%, transparent 70%),
+    radial-gradient(30% 60% at 100% 0%, rgba(34, 211, 238, 0.55) 0%, transparent 70%),
+    radial-gradient(30% 60% at 0% 100%, rgba(34, 211, 238, 0.4) 0%, transparent 70%),
+    linear-gradient(100deg, #1d4ed8 0%, #2d2be0 25%, #6d28d9 50%, #3730a3 75%, #0891b2 100%);
+  background-size: 140% 140%, 140% 140%, 140% 140%, 200% 200%;
+  animation: gx-gradient-shift 22s ease-in-out infinite alternate;
+}
+
+.dark .gx-footer-bg {
+  background-color: #0e0b3d;
+  background-image:
+    radial-gradient(45% 70% at 50% 100%, rgba(147, 51, 234, 0.35) 0%, transparent 70%),
+    radial-gradient(30% 60% at 100% 0%, rgba(8, 145, 178, 0.45) 0%, transparent 70%),
+    radial-gradient(30% 60% at 0% 100%, rgba(8, 145, 178, 0.3) 0%, transparent 70%),
+    linear-gradient(100deg, #0f1a6b 0%, #17147a 25%, #351078 50%, #1a1760 75%, #0b4f66 100%);
+}
+
+@keyframes gx-gradient-shift {
+  0% { background-position: 0% 0%, 100% 100%, 0% 50%; }
+  100% { background-position: 100% 30%, 0% 70%, 100% 50%; }
+}
+
+/* Soft section backgrounds */
+.gx-section-soft {
+  background-image:
+    radial-gradient(closest-side at 12% 30%, rgba(99, 102, 241, 0.12), transparent),
+    radial-gradient(closest-side at 88% 65%, rgba(6, 182, 212, 0.09), transparent);
+}
+
+.dark .gx-section-soft {
+  background-image:
+    radial-gradient(closest-side at 12% 30%, rgba(99, 102, 241, 0.16), transparent),
+    radial-gradient(closest-side at 88% 65%, rgba(168, 85, 247, 0.12), transparent);
+}
+
+/* Gradient border (1px) for glass cards */
+.gx-grad-border {
+  position: relative;
+  isolation: isolate;
+}
+
+.gx-grad-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.35), rgba(6, 182, 212, 0.18) 45%, rgba(168, 85, 247, 0.35));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.dark .gx-grad-border::before {
+  background: linear-gradient(135deg, rgba(129, 140, 248, 0.45), rgba(34, 211, 238, 0.15) 45%, rgba(192, 132, 252, 0.45));
+}
+
+/* Dashed workflow line animation */
+@keyframes gx-dash {
+  to { stroke-dashoffset: -28; }
+}
+
+.gx-flow-line {
+  stroke-dasharray: 6 8;
+  animation: gx-dash 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gx-hero-bg,
+  .gx-footer-bg,
+  .gx-flow-line {
+    animation: none !important;
+  }
+}
+
+/* Homepage navbar: full gradient bar (blue → violet → cyan) */
+.gx-nav-bg {
+  background-color: #3b1fd6;
+  background-image:
+    radial-gradient(40% 140% at 50% 0%, rgba(168, 85, 247, 0.55) 0%, transparent 70%),
+    linear-gradient(90deg, #1d35e0 0%, #3a22e6 30%, #6d1ef0 50%, #4338ca 72%, #0ea5e9 92%, #22d3ee 100%);
+}
+
+.dark .gx-nav-bg {
+  background-color: #120d4a;
+  background-image:
+    radial-gradient(40% 140% at 50% 0%, rgba(124, 58, 237, 0.45) 0%, transparent 70%),
+    linear-gradient(90deg, #0d1670 0%, #1c1281 30%, #3b0f8f 50%, #1e1b6b 72%, #075985 92%, #0e7490 100%);
+}

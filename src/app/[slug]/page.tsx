@@ -7,8 +7,6 @@ import {
 
 import { prisma } from "../../../lib/prisma";
 
-import { Navbar } from "../../../components/navbar";
-import { Footer } from "../../../components/footer";
 import { AnimateIn } from "../../../components/animate-in";
 import { AnimatedHeading } from "../../../components/animated-heading";
 import { FloatingBlob } from "../../../components/floating-blob";
@@ -262,8 +260,6 @@ export default async function ServiceDetailPage({
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 transition-colors duration-300 dark:bg-[#060b16] dark:text-white">
-      <Navbar />
-
       <main className="flex-1 overflow-x-clip">
         {/* =====================================================
             HERO
@@ -715,7 +711,6 @@ export default async function ServiceDetailPage({
         </section>
       </main>
 
-      <Footer />
     </div>
   );
 }

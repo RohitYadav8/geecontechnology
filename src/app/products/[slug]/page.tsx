@@ -7,8 +7,6 @@ import {
   ListChecks,
 } from "lucide-react";
 
-import { Navbar } from "../../../../components/navbar";
-import { Footer } from "../../../../components/footer";
 import { AnimateIn } from "../../../../components/animate-in";
 import { AnimatedHeading } from "../../../../components/animated-heading";
 import { FloatingBlob } from "../../../../components/floating-blob";
@@ -316,8 +314,6 @@ export default async function ProductPage({
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 dark:bg-[#060b16]">
-      <Navbar />
-
       <main className="flex-1 overflow-x-clip">
         {/* =====================================================
             HERO / PRODUCT INTRO
@@ -835,7 +831,6 @@ export default async function ProductPage({
         </section>
       </main>
 
-      <Footer />
     </div>
   );
 }

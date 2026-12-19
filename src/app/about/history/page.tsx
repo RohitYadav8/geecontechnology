@@ -4,8 +4,6 @@ import Image from "next/image";
 import { motion } from "motion/react";
 import { Calendar } from "lucide-react";
 
-import { Navbar } from "../../../../components/navbar";
-import { Footer } from "../../../../components/footer";
 import { TiltCard } from "../../../../components/tilt-card";
 import {
   StaggerContainer,
@@ -36,8 +34,6 @@ export default function HistoryPage() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-slate-50 text-slate-900 dark:bg-[#060b16] dark:text-white">
       <ScrollProgress />
-
-      <Navbar />
 
       <main className="relative">
         {/* =========================================================
@@ -243,7 +239,6 @@ export default function HistoryPage() {
         </section>
       </main>
 
-      <Footer />
     </div>
   );
 }

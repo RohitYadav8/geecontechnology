@@ -3,8 +3,6 @@
 import Image from "next/image";
 import { motion, useMotionTemplate, useMotionValue } from "motion/react";
 
-import { Navbar } from "../../../../components/navbar";
-import { Footer } from "../../../../components/footer";
 import { AnimateIn } from "../../../../components/animate-in";
 import { ScrollProgress } from "../../../../components/scroll-progress";
 import { FloatingBlob } from "../../../../components/floating-blob";
@@ -147,8 +145,6 @@ export default function StrengthsPage() {
     <div className="relative min-h-screen overflow-hidden bg-slate-50 text-slate-900 dark:bg-[#060b16] dark:text-white">
       <ScrollProgress />
 
-      <Navbar />
-
       <main className="relative">
         {/* =========================================================
             HERO
@@ -222,7 +218,6 @@ export default function StrengthsPage() {
         </section>
       </main>
 
-      <Footer />
     </div>
   );
 }
