@@ -232,3 +232,224 @@ html.theme-switching *::after {
     radial-gradient(40% 140% at 50% 0%, rgba(124, 58, 237, 0.45) 0%, transparent 70%),
     linear-gradient(90deg, #0d1670 0%, #1c1281 30%, #3b0f8f 50%, #1e1b6b 72%, #075985 92%, #0e7490 100%);
 }
+
+/* Homepage Product Solutions: royal blue → purple → cyan */
+.gx-products-bg {
+  background-color: #3b2ed6;
+  background-image:
+    radial-gradient(40% 60% at 15% 10%, rgba(6, 182, 212, 0.45) 0%, transparent 70%),
+    radial-gradient(45% 70% at 90% 90%, rgba(124, 58, 237, 0.55) 0%, transparent 70%),
+    linear-gradient(115deg, #2563eb 0%, #4f46e5 35%, #7c3aed 65%, #2563eb 85%, #06b6d4 100%);
+}
+
+.dark .gx-products-bg {
+  background-color: #0d0f45;
+  background-image:
+    radial-gradient(40% 60% at 15% 10%, rgba(8, 145, 178, 0.32) 0%, transparent 70%),
+    radial-gradient(45% 70% at 90% 90%, rgba(109, 40, 217, 0.4) 0%, transparent 70%),
+    linear-gradient(115deg, #0f1f6b 0%, #1b1a72 35%, #33127a 65%, #14206e 85%, #0b4f66 100%);
+}
+
+/* Contact page: pastel (light) / deep navy (dark) with blue, purple, cyan lighting */
+.gx-contact-page {
+  background:
+    radial-gradient(50% 40% at 85% 55%, rgba(6, 182, 212, 0.1) 0%, transparent 70%),
+    linear-gradient(180deg, #f5f7ff 0%, #eef2ff 60%, #f8fafc 100%);
+}
+
+.dark .gx-contact-page {
+  background:
+    radial-gradient(50% 40% at 85% 55%, rgba(6, 182, 212, 0.08) 0%, transparent 70%),
+    #080f1f;
+}
+
+.gx-contact-hero {
+  background:
+    radial-gradient(38% 45% at 50% 68%, rgba(124, 58, 237, 0.16) 0%, transparent 70%),
+    radial-gradient(30% 40% at 12% 20%, rgba(37, 99, 235, 0.16) 0%, transparent 70%),
+    radial-gradient(30% 40% at 88% 18%, rgba(6, 182, 212, 0.16) 0%, transparent 70%);
+}
+
+.dark .gx-contact-hero {
+  background:
+    radial-gradient(38% 45% at 50% 68%, rgba(124, 58, 237, 0.28) 0%, transparent 70%),
+    radial-gradient(30% 40% at 12% 20%, rgba(37, 99, 235, 0.3) 0%, transparent 70%),
+    radial-gradient(30% 40% at 88% 18%, rgba(6, 182, 212, 0.22) 0%, transparent 70%);
+}
+
+/* Gradient border on focused form fields */
+.gx-field {
+  --gx-field-bg: #ffffff;
+}
+
+.dark .gx-field {
+  --gx-field-bg: #0f1838;
+}
+
+.gx-field:focus {
+  border-color: transparent;
+  background:
+    linear-gradient(var(--gx-field-bg), var(--gx-field-bg)) padding-box,
+    linear-gradient(90deg, #2563eb, #7c3aed, #06b6d4) border-box;
+}
+
+/* Contact form: animated gradient border + slow animated panel gradient */
+@keyframes gx-border-flow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+.gx-anim-border {
+  background: linear-gradient(90deg, #2563eb, #7c3aed, #06b6d4, #7c3aed, #2563eb, #7c3aed, #06b6d4);
+  background-size: 300% 100%;
+  animation: gx-border-flow 12s linear infinite;
+}
+
+.gx-panel-grad {
+  background: linear-gradient(135deg, #2563eb 0%, #6d28d9 40%, #7c3aed 55%, #0891b2 85%, #06b6d4 100%);
+  background-size: 220% 220%;
+  animation: gx-panel-shift 16s ease-in-out infinite alternate;
+}
+
+.dark .gx-panel-grad {
+  background-image: linear-gradient(135deg, #1d4ed8 0%, #5b21b6 40%, #6d28d9 55%, #0e7490 85%, #0891b2 100%);
+}
+
+@keyframes gx-panel-shift {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 100%; }
+}
+
+/* Animated gradient border on focused fields (overrides the static one) */
+.gx-field:focus {
+  background:
+    linear-gradient(var(--gx-field-bg), var(--gx-field-bg)) padding-box,
+    linear-gradient(90deg, #2563eb, #7c3aed, #06b6d4, #7c3aed, #2563eb) border-box;
+  background-size: 100% 100%, 300% 100%;
+  animation: gx-field-border 3s linear infinite;
+}
+
+@keyframes gx-field-border {
+  0% { background-position: 0 0, 0% 50%; }
+  100% { background-position: 0 0, 300% 50%; }
+}
+
+/* Glass button with a soft gradient outline */
+.gx-outline-grad {
+  --gx-btn-bg: rgba(255, 255, 255, 0.75);
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(var(--gx-btn-bg), var(--gx-btn-bg)) padding-box,
+    linear-gradient(90deg, rgba(37, 99, 235, 0.55), rgba(124, 58, 237, 0.55), rgba(6, 182, 212, 0.55)) border-box;
+}
+
+.dark .gx-outline-grad {
+  --gx-btn-bg: rgba(15, 26, 64, 0.7);
+}
+
+.gx-outline-grad:hover {
+  --gx-btn-bg: rgba(245, 243, 255, 0.95);
+}
+
+.dark .gx-outline-grad:hover {
+  --gx-btn-bg: rgba(30, 27, 90, 0.85);
+}
+
+.gx-trail {
+  animation: gx-trail-flow 1.6s linear infinite;
+}
+
+@keyframes gx-trail-flow {
+  to { stroke-dashoffset: -20; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gx-anim-border,
+  .gx-panel-grad,
+  .gx-field:focus,
+  .gx-trail {
+    animation: none !important;
+  }
+}
+
+/* Careers page */
+.gx-careers-page {
+  background: #f8fafc;
+}
+
+.dark .gx-careers-page {
+  background: #080f1f;
+}
+
+.gx-underline-flow {
+  background: linear-gradient(90deg, #ffffff, #67e8f9, #c4b5fd, #ffffff, #67e8f9);
+  background-size: 300% 100%;
+  animation: gx-border-flow 6s linear infinite;
+}
+
+/* Dashed gradient border for the resume drop zone */
+.gx-dash-border {
+  --gx-drop-bg: rgba(248, 250, 252, 0.85);
+  background:
+    linear-gradient(var(--gx-drop-bg), var(--gx-drop-bg)) padding-box,
+    repeating-linear-gradient(90deg, #2563eb 0 10px, transparent 10px 16px) top / 100% 1.5px no-repeat,
+    repeating-linear-gradient(90deg, #7c3aed 0 10px, transparent 10px 16px) bottom / 100% 1.5px no-repeat,
+    repeating-linear-gradient(180deg, #2563eb 0 10px, transparent 10px 16px) left / 1.5px 100% no-repeat,
+    repeating-linear-gradient(180deg, #06b6d4 0 10px, transparent 10px 16px) right / 1.5px 100% no-repeat;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.dark .gx-dash-border {
+  --gx-drop-bg: rgba(13, 22, 56, 0.7);
+}
+
+.gx-dash-border:hover,
+.gx-dash-active {
+  --gx-drop-bg: rgba(245, 243, 255, 0.95);
+  box-shadow: 0 14px 32px -18px rgba(124, 58, 237, 0.55);
+}
+
+.dark .gx-dash-border:hover,
+.dark .gx-dash-active {
+  --gx-drop-bg: rgba(30, 27, 90, 0.75);
+}
+
+/* Light trails running around the career image frame */
+.gx-frame-trail {
+  animation: gx-frame-run 7s linear infinite;
+  filter: drop-shadow(0 0 4px rgba(165, 243, 252, 0.9));
+}
+
+.gx-frame-trail-2 {
+  animation-delay: -3.5s;
+  filter: drop-shadow(0 0 4px rgba(196, 181, 253, 0.9));
+}
+
+@keyframes gx-frame-run {
+  to { stroke-dashoffset: -100; }
+}
+
+/* Soft breathing glow behind the View Openings button */
+.gx-cta-glow::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  z-index: -1;
+  border-radius: 16px;
+  background: linear-gradient(90deg, #2563eb, #7c3aed, #06b6d4);
+  filter: blur(12px);
+  opacity: 0.35;
+  animation: gx-cta-pulse 3.2s ease-in-out infinite;
+}
+
+@keyframes gx-cta-pulse {
+  50% { opacity: 0.6; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gx-underline-flow,
+  .gx-frame-trail,
+  .gx-cta-glow::before {
+    animation: none !important;
+  }
+}
