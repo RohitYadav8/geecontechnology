@@ -453,3 +453,129 @@ html.theme-switching *::after {
     animation: none !important;
   }
 }
+
+/* IT Services page */
+.gx-services-page {
+  background: #f8fafc;
+  transition: background-color 0.4s ease;
+}
+
+.dark .gx-services-page {
+  background: #080f1f;
+}
+
+/* illustration stage: pastel in light, dark tech environment in dark */
+.gx-sv-stage {
+  background:
+    radial-gradient(circle at 30% 20%, rgba(186, 230, 253, 0.7), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(221, 214, 254, 0.8), transparent 55%),
+    linear-gradient(135deg, #eef2ff, #f5f3ff 50%, #ecfeff);
+}
+
+.dark .gx-sv-stage {
+  background:
+    radial-gradient(circle at 30% 20%, rgba(37, 99, 235, 0.28), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(124, 58, 237, 0.28), transparent 55%),
+    linear-gradient(135deg, #0a1240, #0d0b2e 50%, #061a2e);
+}
+
+.gx-sv-float { animation: gx-sv-float 6s ease-in-out infinite; }
+.gx-sv-float-alt { animation: gx-sv-float 7.5s ease-in-out infinite reverse; }
+.gx-sv-bob { animation: gx-sv-float 4s ease-in-out infinite; }
+@keyframes gx-sv-float { 50% { transform: translateY(-9px); } }
+
+.gx-sv-twinkle { animation: gx-sv-twinkle 3s ease-in-out infinite; }
+@keyframes gx-sv-twinkle { 50% { opacity: 0.25; } }
+
+.gx-sv-dash { animation: gx-sv-dash 14s linear infinite; }
+@keyframes gx-sv-dash { to { stroke-dashoffset: -620; } }
+
+.gx-sv-flow { animation: gx-sv-flow 1.6s linear infinite; }
+@keyframes gx-sv-flow { to { stroke-dashoffset: -28; } }
+
+.gx-sv-grow,
+.gx-sv-type {
+  transform-box: fill-box;
+  transform-origin: left center;
+}
+.gx-sv-grow { animation: gx-sv-grow 4s ease-in-out infinite; }
+@keyframes gx-sv-grow { 50% { transform: scaleX(0.6); } }
+.gx-sv-type { animation: gx-sv-type 3.6s ease-in-out infinite; }
+@keyframes gx-sv-type {
+  0% { transform: scaleX(0.1); opacity: 0.4; }
+  40%, 85% { transform: scaleX(1); opacity: 1; }
+  100% { transform: scaleX(0.1); opacity: 0.4; }
+}
+
+.gx-sv-blink { animation: gx-sv-blink 3.2s ease-in-out infinite; }
+@keyframes gx-sv-blink { 50% { opacity: 0.45; } }
+.gx-sv-caret { animation: gx-sv-caret 1s steps(1) infinite; }
+@keyframes gx-sv-caret { 50% { opacity: 0; } }
+.gx-sv-led { animation: gx-sv-blink 1.4s ease-in-out infinite; }
+
+.gx-sv-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gx-sv-spin 9s linear infinite;
+}
+@keyframes gx-sv-spin { to { transform: rotate(360deg); } }
+
+.gx-sv-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gx-sv-pulse 2.6s ease-in-out infinite;
+}
+@keyframes gx-sv-pulse { 50% { transform: scale(1.08); opacity: 0.8; } }
+
+.gx-sv-up { animation: gx-sv-up 2.2s ease-in infinite; }
+@keyframes gx-sv-up {
+  0% { transform: translateY(0); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-56px); opacity: 0; }
+}
+.gx-sv-down { animation: gx-sv-down 2.2s ease-in infinite; }
+@keyframes gx-sv-down {
+  0% { transform: translateY(0); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(56px); opacity: 0; }
+}
+
+.gx-sv-rise {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: gx-sv-rise 3.4s ease-in-out infinite;
+}
+@keyframes gx-sv-rise { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+
+.gx-sv-search { animation: gx-sv-search 6s ease-in-out infinite; }
+@keyframes gx-sv-search {
+  0%, 100% { transform: translate(0, 0); }
+  33% { transform: translate(-150px, -110px); }
+  66% { transform: translate(-80px, -40px); }
+}
+
+.gx-sv-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gx-sv-ring 2.4s ease-out infinite;
+}
+@keyframes gx-sv-ring { from { transform: scale(0.7); opacity: 1; } to { transform: scale(1.35); opacity: 0; } }
+
+.gx-sv-orbit {
+  transform-origin: 240px 190px;
+  animation: gx-sv-spin 28s linear infinite;
+}
+.gx-sv-orbit-rev { animation: gx-sv-spin 28s linear infinite reverse; }
+
+.gx-sv-globe {
+  transform-origin: 120px 120px;
+  animation: gx-sv-globe 10s ease-in-out infinite alternate;
+}
+@keyframes gx-sv-globe { from { transform: scaleX(1); } to { transform: scaleX(-1); } }
+
+/* pause card animations while off-screen */
+.gx-sv-paused * { animation-play-state: paused !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="gx-sv-"] { animation: none !important; }
+}
