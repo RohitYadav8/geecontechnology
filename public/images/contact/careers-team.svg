@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Silhouettes of a professional team">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1446"/><stop offset="0.6" stop-color="#2f1a7a"/><stop offset="1" stop-color="#0b4f72"/></linearGradient>
+    <linearGradient id="p1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f5fe0"/><stop offset="1" stop-color="#1b1f66"/></linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c4ae0"/><stop offset="1" stop-color="#22156a"/></linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22a6d6"/><stop offset="1" stop-color="#14306e"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#fff" stroke-opacity="0.05"/></pattern>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/><rect width="600" height="360" fill="url(#grid)"/><rect width="600" height="360" fill="url(#glow)"/>
+  <!-- back row -->
+  <g fill="url(#p2)" opacity="0.85">
+    <circle cx="170" cy="150" r="24"/><path d="M122 260 C122 210 144 186 170 186 C196 186 218 210 218 260Z"/>
+    <circle cx="300" cy="138" r="25"/><path d="M250 260 C250 204 274 176 300 176 C326 176 350 204 350 260Z"/>
+    <circle cx="430" cy="150" r="24"/><path d="M382 260 C382 210 404 186 430 186 C456 186 478 210 478 260Z"/>
+  </g>
+  <!-- front row -->
+  <g fill="url(#p1)">
+    <circle cx="105" cy="196" r="28"/><path d="M48 330 C48 268 74 236 105 236 C136 236 162 268 162 330Z"/>
+    <circle cx="495" cy="196" r="28"/><path d="M438 330 C438 268 464 236 495 236 C526 236 552 268 552 330Z"/>
+  </g>
+  <g fill="url(#p3)">
+    <circle cx="235" cy="188" r="30"/><path d="M174 330 C174 262 202 230 235 230 C268 230 296 262 296 330Z"/>
+    <circle cx="365" cy="188" r="30"/><path d="M304 330 C304 262 332 230 365 230 C398 230 426 262 426 330Z"/>
+  </g>
+  <!-- collars / ties hint -->
+  <g fill="#c7d2fe" opacity="0.45"><path d="M228 232 L235 250 L242 232Z"/><path d="M358 232 L365 250 L372 232Z"/><path d="M98 238 L105 254 L112 238Z"/><path d="M488 238 L495 254 L502 238Z"/></g>
+  <rect y="328" width="600" height="32" fill="#070d2e"/>
+  <path d="M0 328 H600" stroke="url(#p3)" stroke-width="2" opacity="0.7"/>
+</svg>

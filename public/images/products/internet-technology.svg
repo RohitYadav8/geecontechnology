@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Glowing globe wrapped in a connected internet network">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1446"/><stop offset="0.55" stop-color="#1b1466"/><stop offset="1" stop-color="#062c4d"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.55" r="0.55"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.55"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pad" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="0.5" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/></pattern>
+  </defs>
+  <rect width="640" height="440" fill="url(#bg)"/><rect width="640" height="440" fill="url(#grid)"/><rect width="640" height="440" fill="url(#glow)"/>
+  <ellipse cx="320" cy="372" rx="230" ry="40" fill="url(#pad)"/>
+  <ellipse cx="320" cy="372" rx="200" ry="30" fill="none" stroke="url(#ring)" stroke-width="3"/>
+  <ellipse cx="320" cy="372" rx="160" ry="22" fill="none" stroke="url(#ring)" stroke-width="1.5" opacity="0.6"/>
+  <g transform="translate(320 200)">
+    <circle r="130" fill="url(#face)" opacity="0.25"/>
+    <circle r="110" fill="#121a55" stroke="url(#ring)" stroke-width="4"/>
+    <g fill="none" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="2">
+      <ellipse rx="110" ry="40"/><ellipse rx="110" ry="80"/><ellipse rx="44" ry="110"/><ellipse rx="84" ry="110"/><path d="M0 -110V110M-110 0H110"/>
+    </g>
+    <path d="M-60 -50 c20 -10 40 4 30 20 s-30 10 -40 30 c-8 16 -30 0 -20 -20z" fill="#7c3aed" opacity="0.6"/>
+    <path d="M20 20 c30 -10 50 10 40 30 s-34 26 -50 10 c-10 -12 -4 -34 10 -40z" fill="#2563eb" opacity="0.7"/>
+    <ellipse rx="170" ry="50" fill="none" stroke="url(#ring)" stroke-width="3" transform="rotate(-18)"/>
+    <g fill="#ffffff"><circle cx="-150" cy="40" r="9"/><circle cx="160" cy="-40" r="9"/><circle cx="60" cy="-58" r="7" fill="#67e8f9"/><circle cx="-80" cy="72" r="7" fill="#c4b5fd"/></g>
+  </g>
+  <g transform="translate(70 60)"><rect width="110" height="64" rx="16" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.4"/><path d="M30 32 l-10 0 M28 22 a14 14 0 0 1 0 20" stroke="#67e8f9" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="50" y="24" width="44" height="7" rx="3.5" fill="#e0e7ff"/><rect x="50" y="36" width="30" height="6" rx="3" fill="#a5b4fc"/></g>
+  <g transform="translate(470 290)"><rect width="110" height="64" rx="16" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.4"/><text x="18" y="40" font-family="monospace" font-size="20" font-weight="700" fill="#c4b5fd">&lt;/&gt;</text><rect x="64" y="24" width="30" height="7" rx="3.5" fill="#e0e7ff"/><rect x="64" y="36" width="22" height="6" rx="3" fill="#67e8f9"/></g>
+</svg>

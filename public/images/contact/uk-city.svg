@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Stylised UK port city skyline at dusk">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1446"/><stop offset="0.6" stop-color="#2a1d7a"/><stop offset="1" stop-color="#0e5a86"/></linearGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3341a8"/><stop offset="1" stop-color="#151b5c"/></linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c2fa6"/><stop offset="1" stop-color="#1b1460"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e7490" stop-opacity="0.7"/><stop offset="1" stop-color="#071033"/></linearGradient>
+    <radialGradient id="sun" cx="0.72" cy="0.55" r="0.35"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#sky)"/><rect width="600" height="360" fill="url(#sun)"/>
+  <!-- harbour cranes -->
+  <g fill="none" stroke="#5b6bd6" stroke-width="5" stroke-linejoin="round">
+    <path d="M470 270 V150 L540 150 M470 170 L430 150 L540 150 M490 150 V270"/>
+    <path d="M540 150 V176" stroke-width="2"/>
+  </g>
+  <!-- town: terraces, clock tower, church spire -->
+  <g fill="url(#b1)">
+    <path d="M0 300 V236 L24 218 L48 236 L72 218 L96 236 L120 218 L144 236 V300Z"/>
+    <rect x="150" y="214" width="56" height="86"/>
+    <path d="M214 300 V140 L226 122 L238 140 V300Z"/>
+    <rect x="206" y="196" width="40" height="104"/>
+    <path d="M330 300 V200 L346 120 L362 200 V300Z"/>
+    <rect x="370" y="226" width="80" height="74"/>
+  </g>
+  <g fill="url(#b2)">
+    <rect x="250" y="176" width="70" height="124"/>
+    <path d="M250 176 L285 156 L320 176Z"/>
+    <rect x="300" y="236" width="40" height="64"/>
+    <rect x="96" y="250" width="70" height="50"/>
+  </g>
+  <circle cx="226" cy="158" r="7" fill="#a5f3fc" opacity="0.8"/>
+  <!-- windows -->
+  <g fill="#a5f3fc" opacity="0.55">
+    <rect x="160" y="226" width="8" height="10"/><rect x="178" y="226" width="8" height="10"/><rect x="160" y="250" width="8" height="10"/><rect x="190" y="250" width="8" height="10"/>
+    <rect x="262" y="192" width="8" height="10"/><rect x="282" y="192" width="8" height="10"/><rect x="302" y="192" width="8" height="10"/><rect x="262" y="216" width="8" height="10"/><rect x="302" y="216" width="8" height="10"/><rect x="282" y="240" width="8" height="10"/>
+    <rect x="382" y="240" width="8" height="10"/><rect x="402" y="240" width="8" height="10"/><rect x="422" y="262" width="8" height="10"/>
+    <rect x="14" y="252" width="8" height="10"/><rect x="62" y="252" width="8" height="10"/><rect x="110" y="252" width="8" height="10"/>
+  </g>
+  <!-- ship at the quay -->
+  <path d="M440 300 L456 272 H584 L572 300Z" fill="#1e2a78"/>
+  <g fill="#4c5bd4"><rect x="470" y="256" width="22" height="16"/><rect x="496" y="256" width="22" height="16" fill="#7c3aed"/><rect x="522" y="256" width="22" height="16" fill="#06b6d4"/><rect x="548" y="260" width="18" height="12"/></g>
+  <rect y="300" width="600" height="60" fill="url(#sea)"/>
+  <g stroke="#67e8f9" stroke-opacity="0.35" stroke-width="2"><path d="M30 318 H90 M160 328 H260 M330 316 H400 M450 332 H560"/></g>
+</svg>
