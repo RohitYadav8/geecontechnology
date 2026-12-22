@@ -16,7 +16,7 @@ const PARTICLES = [
   [44, 44, 4], [52, 58, 3], [22, 24, 3], [40, 76, 4], [58, 36, 3],
 ];
 
-export function SideWaves({ side, id }) {
+export function SideWaves({ side, id, particleClassName = "" }) {
   const gradientId = `${id}-${side}`;
   return (
     <div
@@ -47,7 +47,7 @@ export function SideWaves({ side, id }) {
         {PARTICLES.map(([left, top, size], index) => (
           <span
             key={index}
-            className={styles.particle}
+            className={`${styles.particle} ${particleClassName}`}
             style={{ left: `${left}%`, top: `${top}%`, width: size, height: size, animationDelay: `${-index * 0.7}s` }}
           />
         ))}
