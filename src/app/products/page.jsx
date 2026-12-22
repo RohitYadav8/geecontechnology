@@ -1,11 +1,7 @@
-import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-
 import { prisma } from "../../../lib/prisma";
 import { MotionProvider } from "../../../components/geecon/motion-provider";
-import { HeadingBar, Reveal } from "../../../components/geecon/reveal";
-import { ServiceTitle } from "../../../components/original-service/service-title";
+import { ProductsHero } from "./products-hero";
+import { ProductShowcase } from "./product-showcase";
 
 /* Render on each request so admin edits to product images show at once */
 export const dynamic = "force-dynamic";
@@ -150,13 +146,6 @@ const PRODUCTS = [
   },
 ];
 
-const CARD =
-  "gx-grad-border rounded-[22px] bg-white shadow-[0_24px_60px_-40px_rgba(30,41,99,0.45)] dark:bg-[#0c1233] dark:shadow-[0_24px_60px_-40px_rgba(0,0,0,0.9)]";
-
-/* Homepage service-card hover: purple lift shadow, deeper glow in dark */
-const CARD_HOVER =
-  "transition-shadow duration-500 group-hover/card:shadow-[0_34px_70px_-34px_rgba(91,33,182,0.45)] dark:group-hover/card:shadow-[0_34px_70px_-30px_rgba(124,58,237,0.5)]";
-
 /* Images and active state from the database; the text never depends on it */
 async function getProductRecords() {
   try {
@@ -171,135 +160,22 @@ async function getProductRecords() {
   }
 }
 
-function ReadMore({ product, className = "" }) {
-  return (
-    <Link
-      href={`/products/${product.slug}`}
-      aria-label={`Read More about ${product.name}`}
-      className={`gx-cta-glow group/link relative inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 via-violet-600 to-cyan-500 px-5 text-[14px] font-bold text-white shadow-md shadow-violet-500/20 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-lg hover:shadow-violet-500/40 hover:brightness-110 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${className}`}
-    >
-      Read More
-      <ArrowRight size={15} className="transition-transform duration-300 group-hover/link:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover/link:translate-x-0" />
-    </Link>
-  );
-}
-
-function ProductCard({ product, record }) {
-  return (
-    <div className="group/card relative h-full transition-transform duration-500 ease-out hover:-translate-y-1.5 focus-within:-translate-y-1.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:focus-within:translate-y-0 lg:h-[410px] lg:[perspective:1500px]">
-      <div className="relative flex h-full w-full flex-col transition-transform duration-700 ease-[cubic-bezier(.2,.7,.2,1)] motion-reduce:transition-none lg:block lg:[transform-style:preserve-3d] lg:group-focus-within/card:[transform:rotateY(180deg)] lg:group-hover/card:[transform:rotateY(180deg)]">
-        {/* ---------- Front: images, name, subtitle, taglines ---------- */}
-        <article className={`${CARD} ${CARD_HOVER} flex flex-col overflow-hidden p-2.5 max-lg:rounded-b-none lg:absolute! lg:inset-0 lg:[backface-visibility:hidden]`}>
-          <div className="relative h-[96px] shrink-0 overflow-hidden rounded-[16px] bg-slate-100 dark:bg-[#0b1330]">
-            {record?.bannerImage ? (
-              <Image
-                src={record.bannerImage}
-                alt={product.name}
-                fill
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="object-cover object-center transition-transform duration-700 ease-out group-hover/card:scale-[1.07] motion-reduce:transition-none motion-reduce:group-hover/card:scale-100"
-              />
-            ) : (
-              <div className="h-full w-full bg-gradient-to-r from-blue-600 via-violet-600 to-cyan-500" />
-            )}
-          </div>
-
-          {record?.logoImage ? (
-            <div className="relative z-10 mx-auto -mt-[36px] flex h-[74px] w-[74px] shrink-0 items-center justify-center overflow-hidden rounded-full border-[3px] border-violet-500 bg-white p-2.5 shadow-[0_10px_26px_-8px_rgba(91,33,182,0.45)] dark:border-violet-400">
-              <Image src={record.logoImage} alt={`${product.name} logo`} width={74} height={74} className="h-full w-full object-contain" />
-            </div>
-          ) : (
-            <div className="h-4" />
-          )}
-
-          <div className="flex flex-1 flex-col px-4 pb-4 pt-3 text-center sm:px-5 lg:justify-center lg:pb-8">
-            <h2 className="text-[19px] font-bold leading-tight tracking-[-0.02em] text-slate-900 dark:text-white">{product.name}</h2>
-            <p className="mt-1 text-[12.5px] font-semibold text-violet-600 dark:text-violet-300">{product.subtitle}</p>
-            <div className="mt-4 space-y-1.5">
-              {product.taglines.map((tagline) => (
-                <p key={tagline} className="text-[13px] leading-[1.65] text-slate-600 dark:text-slate-300">
-                  {tagline}
-                </p>
-              ))}
-            </div>
-          </div>
-        </article>
-
-        {/* ---------- Back: tour heading, feature heading, description, Read More
-             (flips in on desktop; stacked under the front on smaller screens) ---------- */}
-        <article
-          className={`${CARD} ${CARD_HOVER} flex flex-1 flex-col overflow-hidden text-center max-lg:-mt-px max-lg:rounded-t-none lg:absolute! lg:inset-0 lg:[backface-visibility:hidden] lg:[transform:rotateY(180deg)]`}
-        >
-          <div className="flex flex-1 flex-col px-5 pb-2 pt-5 sm:px-6 lg:justify-center lg:pt-6">
-            <p className="gx-grad-text text-[11px] font-extrabold tracking-[0.12em]">{product.tour}</p>
-            <div className="mx-auto mt-3 h-px w-full bg-slate-100 dark:bg-white/[0.08]" />
-            <h3 className="mt-4 text-[17px] font-extrabold leading-tight text-slate-900 dark:text-white">{product.feature}</h3>
-            <p className="mt-3 text-[13px] leading-[1.7] text-slate-600 dark:text-slate-300">{product.description}</p>
-            {record?.logoImage && (
-              <div className="mx-auto mt-5 hidden h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full border border-slate-200 bg-white p-1.5 lg:flex dark:border-white/10">
-                <Image src={record.logoImage} alt="" width={36} height={36} className="h-full w-full object-contain" />
-              </div>
-            )}
-          </div>
-          <ReadMore product={product} className="m-2.5 h-[46px] shrink-0 rounded-[16px]" />
-        </article>
-      </div>
-    </div>
-  );
-}
-
 export default async function ProductsPage() {
   const records = await getProductRecords();
-  const products = PRODUCTS.filter((product) => records.get(product.slug)?.isActive !== false);
+  const products = PRODUCTS.filter((product) => records.get(product.slug)?.isActive !== false).map((product) => ({
+    product,
+    record: records.get(product.slug) ?? null,
+  }));
 
   return (
     <MotionProvider>
       <div className="gx-page flex min-h-screen flex-col">
         <main className="flex-1 overflow-x-clip">
-          {/* ================= HERO (homepage hero background) ================= */}
+          <ProductsHero title={TITLE} intro={INTRO} />
 
-          <section className="gx-hero-bg relative isolate overflow-hidden px-6 pb-40 pt-16 text-center sm:px-8 sm:pb-44 sm:pt-20 lg:px-10">
-            <div
-              aria-hidden
-              className="pointer-events-none absolute inset-0 opacity-[0.08]"
-              style={{
-                backgroundImage:
-                  "linear-gradient(rgba(255,255,255,.7) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.7) 1px, transparent 1px)",
-                backgroundSize: "56px 56px",
-                maskImage: "radial-gradient(ellipse at 50% 40%, #000 30%, transparent 75%)",
-              }}
-            />
-            <div aria-hidden className="pointer-events-none absolute -bottom-24 left-1/2 h-48 w-[120%] -translate-x-1/2 rounded-[100%] bg-cyan-400/20 blur-3xl" />
-            <svg aria-hidden className="pointer-events-none absolute inset-x-0 bottom-24 h-24 w-full opacity-40" viewBox="0 0 1200 100" preserveAspectRatio="none">
-              <path className="gx-flow-line" d="M0 70 C200 20 400 100 600 60 S1000 10 1200 50" fill="none" stroke="#a5b4fc" strokeWidth="1.5" />
-              <path className="gx-flow-line" d="M0 90 C250 50 450 110 650 80 S1000 40 1200 75" fill="none" stroke="#67e8f9" strokeWidth="1" />
-            </svg>
-
-            <div className="relative">
-              <ServiceTitle title={TITLE} />
-            </div>
-          </section>
-
-          {/* ================= INTRO + PRODUCTS ================= */}
-
-          <section className="gx-section-soft relative z-10 pb-20 sm:pb-24">
-            <div className="mx-auto -mt-28 max-w-7xl px-4 sm:-mt-32 sm:px-6 lg:px-10">
-              <Reveal y={30}>
-                <div className={`${CARD} p-6 text-center sm:p-8 lg:px-14 lg:py-10`}>
-                  <HeadingBar className="mx-auto mb-5" />
-                  <p className="mx-auto max-w-4xl text-[16px] font-medium leading-8 text-slate-700 sm:text-[17px] sm:leading-9 dark:text-slate-200">
-                    {INTRO}
-                  </p>
-                </div>
-              </Reveal>
-
-              <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                {products.map((product, index) => (
-                  <Reveal key={product.slug} y={26} delay={(index % 3) * 0.08} className="h-full">
-                    <ProductCard product={product} record={records.get(product.slug)} />
-                  </Reveal>
-                ))}
-              </div>
+          <section className="gx-section-soft relative px-4 pb-20 pt-4 sm:px-6 sm:pb-24 lg:px-10">
+            <div className="mx-auto max-w-7xl">
+              <ProductShowcase products={products} />
             </div>
           </section>
         </main>
