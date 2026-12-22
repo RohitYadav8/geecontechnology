@@ -28,7 +28,7 @@ export default function ClientLogoGrid({
             alt={client.name}
             width={180}
             height={80}
-            className="max-h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+            className="max-h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105 dark:rounded-lg dark:bg-white dark:p-1"
           />
         </div>
       ))}
